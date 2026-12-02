@@ -1,0 +1,289 @@
+{
+  "runtime": "MuJoCo 3.7.0",
+  "source_triangles": 393270,
+  "visual_triangles": 37782,
+  "meshes": [
+    {
+      "id": 0,
+      "vertex_offset": 0,
+      "vertex_count": 851,
+      "index_offset": 10212,
+      "index_count": 5091,
+      "source_faces": 21216
+    },
+    {
+      "id": 1,
+      "vertex_offset": 30576,
+      "vertex_count": 4419,
+      "index_offset": 83604,
+      "index_count": 26490,
+      "source_faces": 36102
+    },
+    {
+      "id": 2,
+      "vertex_offset": 189564,
+      "vertex_count": 149,
+      "index_offset": 191352,
+      "index_count": 870,
+      "source_faces": 3632
+    },
+    {
+      "id": 3,
+      "vertex_offset": 194832,
+      "vertex_count": 157,
+      "index_offset": 196716,
+      "index_count": 918,
+      "source_faces": 3842
+    },
+    {
+      "id": 4,
+      "vertex_offset": 200388,
+      "vertex_count": 243,
+      "index_offset": 203304,
+      "index_count": 1419,
+      "source_faces": 5924
+    },
+    {
+      "id": 5,
+      "vertex_offset": 208980,
+      "vertex_count": 790,
+      "index_offset": 218460,
+      "index_count": 4680,
+      "source_faces": 17096
+    },
+    {
+      "id": 6,
+      "vertex_offset": 237180,
+      "vertex_count": 57,
+      "index_offset": 237864,
+      "index_count": 342,
+      "source_faces": 1422
+    },
+    {
+      "id": 7,
+      "vertex_offset": 239232,
+      "vertex_count": 528,
+      "index_offset": 245568,
+      "index_count": 3132,
+      "source_faces": 13066
+    },
+    {
+      "id": 8,
+      "vertex_offset": 258096,
+      "vertex_count": 148,
+      "index_offset": 259872,
+      "index_count": 870,
+      "source_faces": 3624
+    },
+    {
+      "id": 9,
+      "vertex_offset": 263352,
+      "vertex_count": 158,
+      "index_offset": 265248,
+      "index_count": 924,
+      "source_faces": 3852
+    },
+    {
+      "id": 10,
+      "vertex_offset": 268944,
+      "vertex_count": 243,
+      "index_offset": 271860,
+      "index_count": 1422,
+      "source_faces": 5924
+    },
+    {
+      "id": 11,
+      "vertex_offset": 277548,
+      "vertex_count": 790,
+      "index_offset": 287028,
+      "index_count": 4686,
+      "source_faces": 17044
+    },
+    {
+      "id": 12,
+      "vertex_offset": 305772,
+      "vertex_count": 57,
+      "index_offset": 306456,
+      "index_count": 342,
+      "source_faces": 1422
+    },
+    {
+      "id": 13,
+      "vertex_offset": 307824,
+      "vertex_count": 529,
+      "index_offset": 314172,
+      "index_count": 3138,
+      "source_faces": 13074
+    },
+    {
+      "id": 14,
+      "vertex_offset": 326724,
+      "vertex_count": 426,
+      "index_offset": 331836,
+      "index_count": 2976,
+      "source_faces": 12398
+    },
+    {
+      "id": 15,
+      "vertex_offset": 343740,
+      "vertex_count": 68,
+      "index_offset": 344556,
+      "index_count": 408,
+      "source_faces": 1716
+    },
+    {
+      "id": 16,
+      "vertex_offset": 346188,
+      "vertex_count": 2054,
+      "index_offset": 370836,
+      "index_count": 12339,
+      "source_faces": 51410
+    },
+    {
+      "id": 17,
+      "vertex_offset": 420192,
+      "vertex_count": 225,
+      "index_offset": 422892,
+      "index_count": 1164,
+      "source_faces": 4866
+    },
+    {
+      "id": 18,
+      "vertex_offset": 427548,
+      "vertex_count": 746,
+      "index_offset": 436500,
+      "index_count": 4476,
+      "source_faces": 18654
+    },
+    {
+      "id": 19,
+      "vertex_offset": 454404,
+      "vertex_count": 143,
+      "index_offset": 456120,
+      "index_count": 846,
+      "source_faces": 3534
+    },
+    {
+      "id": 20,
+      "vertex_offset": 459504,
+      "vertex_count": 322,
+      "index_offset": 463368,
+      "index_count": 1920,
+      "source_faces": 8004
+    },
+    {
+      "id": 21,
+      "vertex_offset": 471048,
+      "vertex_count": 199,
+      "index_offset": 473436,
+      "index_count": 1194,
+      "source_faces": 4982
+    },
+    {
+      "id": 22,
+      "vertex_offset": 478212,
+      "vertex_count": 74,
+      "index_offset": 479100,
+      "index_count": 423,
+      "source_faces": 1774
+    },
+    {
+      "id": 23,
+      "vertex_offset": 480792,
+      "vertex_count": 287,
+      "index_offset": 484236,
+      "index_count": 1710,
+      "source_faces": 7122
+    },
+    {
+      "id": 24,
+      "vertex_offset": 491076,
+      "vertex_count": 70,
+      "index_offset": 491916,
+      "index_count": 408,
+      "source_faces": 1718
+    },
+    {
+      "id": 25,
+      "vertex_offset": 493548,
+      "vertex_count": 257,
+      "index_offset": 496632,
+      "index_count": 1530,
+      "source_faces": 6372
+    },
+    {
+      "id": 26,
+      "vertex_offset": 502752,
+      "vertex_count": 1832,
+      "index_offset": 524736,
+      "index_count": 10980,
+      "source_faces": 45748
+    },
+    {
+      "id": 27,
+      "vertex_offset": 568656,
+      "vertex_count": 143,
+      "index_offset": 570372,
+      "index_count": 846,
+      "source_faces": 3534
+    },
+    {
+      "id": 28,
+      "vertex_offset": 573756,
+      "vertex_count": 323,
+      "index_offset": 577632,
+      "index_count": 1926,
+      "source_faces": 8036
+    },
+    {
+      "id": 29,
+      "vertex_offset": 585336,
+      "vertex_count": 199,
+      "index_offset": 587724,
+      "index_count": 1200,
+      "source_faces": 4998
+    },
+    {
+      "id": 30,
+      "vertex_offset": 592524,
+      "vertex_count": 73,
+      "index_offset": 593400,
+      "index_count": 426,
+      "source_faces": 1774
+    },
+    {
+      "id": 31,
+      "vertex_offset": 595104,
+      "vertex_count": 287,
+      "index_offset": 598548,
+      "index_count": 1710,
+      "source_faces": 7120
+    },
+    {
+      "id": 32,
+      "vertex_offset": 605388,
+      "vertex_count": 65,
+      "index_offset": 606168,
+      "index_count": 378,
+      "source_faces": 1590
+    },
+    {
+      "id": 33,
+      "vertex_offset": 607680,
+      "vertex_count": 275,
+      "index_offset": 610980,
+      "index_count": 1638,
+      "source_faces": 6828
+    },
+    {
+      "id": 34,
+      "vertex_offset": 617532,
+      "vertex_count": 1756,
+      "index_offset": 638604,
+      "index_count": 10524,
+      "source_faces": 43852
+    }
+  ],
+  "sha256": "e9ccc5fd9d93ef1ae187dad0d1999f701e5f09182cffd1be6ed2373f92f1135f",
+  "source_xml_sha256": "886de4aa05ea3581896865695c042290997f68782c988ad904c03c04a38206ca"
+}

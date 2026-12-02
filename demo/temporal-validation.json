@@ -1,0 +1,610 @@
+{
+  "checkpoint_sha256": "c8d8a28f29401278c4932eed2e96f862887fb3911e8efcc68a2bc90d51547812",
+  "memory_shape": [
+    1,
+    103,
+    11,
+    17
+  ],
+  "parity": {
+    "actions": 0.0000019073486328125,
+    "next_mean": 1.7881393432617188e-7,
+    "next_variance": 2.6426278054714203e-8,
+    "next_validity": 0,
+    "next_confidence": 2.384185791015625e-7,
+    "actor_confidence": 0,
+    "next_memory": 2.384185791015625e-7,
+    "instantaneous": 2.384185791015625e-7
+  },
+  "sequence": {
+    "type": "sequence-validation",
+    "steps": 96,
+    "errors": {
+      "actions": 0.0000050067901611328125,
+      "belief": 0.0000024437904357910156,
+      "confidence": 1.4901161193847656e-7,
+      "instantaneous": 3.5762786865234375e-7
+    }
+  },
+  "reset": true,
+  "preselected_start_speed": true,
+  "pause_resume_preserves_speed": true,
+  "reset_preserves_speed": true,
+  "speed_increments": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6
+  ],
+  "speed_persistence": true,
+  "space_stop": true,
+  "course": {
+    "steps": 16,
+    "tread_depth_m": 0.3,
+    "first_tread_center_m": 1.85,
+    "half_width_m": 10,
+    "landing_length_m": 3,
+    "default_riser_m": 0.1,
+    "riser_m": 0.1
+  },
+  "stair_samples": [
+    {
+      "t": 0.5,
+      "x": 0.16252930841908844,
+      "z": 0.7722518226056485,
+      "q": [
+        0.9992404623505763,
+        -0.004468178678408741,
+        0.027685289689964025,
+        -0.02705657989265407
+      ],
+      "c": 0.41690289974212646,
+      "meanGap": 0.012214299988619146,
+      "inference": 3.699999988079071,
+      "physics": 3,
+      "render": 1.2999999821186066,
+      "playing": true,
+      "status": "Select speed before Start, or tap W/S while walking: ±0.1 m/s. Hold A/D to move sideways, Q/R to turn. Space stops."
+    },
+    {
+      "t": 1.04,
+      "x": 0.4646843430508029,
+      "z": 0.7861778881221638,
+      "q": [
+        0.9959502483777155,
+        -0.03805397692904694,
+        0.015128669576330842,
+        -0.08003824681426695
+      ],
+      "c": 0.6776677966117859,
+      "meanGap": 0.013521584278759472,
+      "inference": 3.9000000059604645,
+      "physics": 1.399999976158142,
+      "render": 0.7000000178813934,
+      "playing": true,
+      "status": "Select speed before Start, or tap W/S while walking: ±0.1 m/s. Hold A/D to move sideways, Q/R to turn. Space stops."
+    },
+    {
+      "t": 1.58,
+      "x": 0.7537026793479964,
+      "z": 0.7814973749190949,
+      "q": [
+        0.9991968618453367,
+        0.005238181583369387,
+        0.0031237338202719776,
+        -0.039603472311794195
+      ],
+      "c": 0.8227413296699524,
+      "meanGap": 0.012873500426185323,
+      "inference": 3.600000023841858,
+      "physics": 1.0999999940395355,
+      "render": 0.7000000178813934,
+      "playing": true,
+      "status": "Select speed before Start, or tap W/S while walking: ±0.1 m/s. Hold A/D to move sideways, Q/R to turn. Space stops."
+    },
+    {
+      "t": 2.1,
+      "x": 1.0462553374869568,
+      "z": 0.7818186727852716,
+      "q": [
+        0.9992503440448907,
+        0.01801074275211147,
+        0.016904987033699723,
+        -0.029809134255703258
+      ],
+      "c": 0.9005396366119385,
+      "meanGap": 0.019021922254307384,
+      "inference": 5.200000017881393,
+      "physics": 1.2000000178813934,
+      "render": 1,
+      "playing": true,
+      "status": "Select speed before Start, or tap W/S while walking: ±0.1 m/s. Hold A/D to move sideways, Q/R to turn. Space stops."
+    },
+    {
+      "t": 2.6,
+      "x": 1.330917929280043,
+      "z": 0.7806508634066768,
+      "q": [
+        0.998498476876174,
+        -0.018649641546230274,
+        0.014927539686307662,
+        -0.04929656281193827
+      ],
+      "c": 0.9430170059204102,
+      "meanGap": 0.01283236254345287,
+      "inference": 2.7999999821186066,
+      "physics": 1,
+      "render": 0.7000000178813934,
+      "playing": true,
+      "status": "Select speed before Start, or tap W/S while walking: ±0.1 m/s. Hold A/D to move sideways, Q/R to turn. Space stops."
+    },
+    {
+      "t": 3.12,
+      "x": 1.620711167027187,
+      "z": 0.7850474331736943,
+      "q": [
+        0.9998553116187056,
+        0.012052690937458421,
+        0.007020615070002255,
+        -0.009736500041891421
+      ],
+      "c": 0.9680827260017395,
+      "meanGap": 0.012905390664217944,
+      "inference": 2.5999999940395355,
+      "physics": 0.800000011920929,
+      "render": 1.4000000059604645,
+      "playing": true,
+      "status": "Select speed before Start, or tap W/S while walking: ±0.1 m/s. Hold A/D to move sideways, Q/R to turn. Space stops."
+    },
+    {
+      "t": 3.64,
+      "x": 1.8984913869266093,
+      "z": 0.840387782562217,
+      "q": [
+        0.9995259512156921,
+        0.000544288115791373,
+        0.02080488264627946,
+        -0.02268773798524246
+      ],
+      "c": 0.6498594880104065,
+      "meanGap": 0.05581333061909293,
+      "inference": 4,
+      "physics": 1.300000011920929,
+      "render": 0.9000000059604645,
+      "playing": true,
+      "status": "Select speed before Start, or tap W/S while walking: ±0.1 m/s. Hold A/D to move sideways, Q/R to turn. Space stops."
+    },
+    {
+      "t": 4.16,
+      "x": 2.0033582826648417,
+      "z": 0.9119356519330486,
+      "q": [
+        0.9967018644119782,
+        -0.02997867462348626,
+        0.022958746109330606,
+        -0.07183013659037574
+      ],
+      "c": 0.7832894325256348,
+      "meanGap": 0.05356425881624859,
+      "inference": 6.699999988079071,
+      "physics": 1.199999988079071,
+      "render": 0.5,
+      "playing": true,
+      "status": "Select speed before Start, or tap W/S while walking: ±0.1 m/s. Hold A/D to move sideways, Q/R to turn. Space stops."
+    },
+    {
+      "t": 4.68,
+      "x": 2.0903255261280997,
+      "z": 0.908602318157693,
+      "q": [
+        0.9952190517094972,
+        0.04421868136171618,
+        0.009358038316212309,
+        -0.08658045074930927
+      ],
+      "c": 0.8582448959350586,
+      "meanGap": 0.04701884477374388,
+      "inference": 3.300000011920929,
+      "physics": 1.7999999821186066,
+      "render": 0.5,
+      "playing": true,
+      "status": "Select speed before Start, or tap W/S while walking: ±0.1 m/s. Hold A/D to move sideways, Q/R to turn. Space stops."
+    },
+    {
+      "t": 5.22,
+      "x": 2.3300304450188043,
+      "z": 0.9933775858818509,
+      "q": [
+        0.9919737055612627,
+        -0.05920555988119112,
+        0.002287434830276407,
+        -0.11170334281529255
+      ],
+      "c": 0.9130064845085144,
+      "meanGap": 0.04817662455320836,
+      "inference": 2.7999999821186066,
+      "physics": 1.199999988079071,
+      "render": 0.699999988079071,
+      "playing": true,
+      "status": "Select speed before Start, or tap W/S while walking: ±0.1 m/s. Hold A/D to move sideways, Q/R to turn. Space stops."
+    },
+    {
+      "t": 5.74,
+      "x": 2.6192825742473316,
+      "z": 1.118505232303465,
+      "q": [
+        0.9955916648129477,
+        0.004975018756587903,
+        -0.02030505738331516,
+        -0.09143407892036226
+      ],
+      "c": 0.9410140514373779,
+      "meanGap": 0.02901113425745046,
+      "inference": 5.0999999940395355,
+      "physics": 2.199999988079071,
+      "render": 0.6000000238418579,
+      "playing": true,
+      "status": "Select speed before Start, or tap W/S while walking: ±0.1 m/s. Hold A/D to move sideways, Q/R to turn. Space stops."
+    },
+    {
+      "t": 6.26,
+      "x": 2.8439473207779846,
+      "z": 1.1899325750673557,
+      "q": [
+        0.9984621732950157,
+        0.04578906668675778,
+        -0.015507605430253223,
+        -0.02713234314925261
+      ],
+      "c": 0.9617757201194763,
+      "meanGap": 0.029638935916404673,
+      "inference": 5.300000011920929,
+      "physics": 1.5,
+      "render": 0.4000000059604645,
+      "playing": true,
+      "status": "Select speed before Start, or tap W/S while walking: ±0.1 m/s. Hold A/D to move sideways, Q/R to turn. Space stops."
+    },
+    {
+      "t": 6.78,
+      "x": 3.113101893843394,
+      "z": 1.2819972980121346,
+      "q": [
+        0.9988618326787205,
+        -0.00903054189164189,
+        -0.015116651564932021,
+        -0.04432804277559907
+      ],
+      "c": 0.9753595590591431,
+      "meanGap": 0.0474814086913425,
+      "inference": 4.9000000059604645,
+      "physics": 1.699999988079071,
+      "render": 0.6000000238418579,
+      "playing": true,
+      "status": "Select speed before Start, or tap W/S while walking: ±0.1 m/s. Hold A/D to move sideways, Q/R to turn. Space stops."
+    },
+    {
+      "t": 7.32,
+      "x": 3.3467506333889867,
+      "z": 1.3238383002527818,
+      "q": [
+        0.9968617352437047,
+        0.04686234588299765,
+        -0.004108623982050863,
+        -0.06366883503116472
+      ],
+      "c": 0.9842251539230347,
+      "meanGap": 0.0469013884026099,
+      "inference": 2.199999988079071,
+      "physics": 1.2000000178813934,
+      "render": 0.800000011920929,
+      "playing": true,
+      "status": "Select speed before Start, or tap W/S while walking: ±0.1 m/s. Hold A/D to move sideways, Q/R to turn. Space stops."
+    },
+    {
+      "t": 7.84,
+      "x": 3.647792586690045,
+      "z": 1.4702854255631441,
+      "q": [
+        0.9990593404903481,
+        0.006061984120567544,
+        -0.01630513183537948,
+        -0.039721898284738585
+      ],
+      "c": 0.9894730448722839,
+      "meanGap": 0.037317377679488235,
+      "inference": 3.9000000059604645,
+      "physics": 1.399999976158142,
+      "render": 0.699999988079071,
+      "playing": true,
+      "status": "Select speed before Start, or tap W/S while walking: ±0.1 m/s. Hold A/D to move sideways, Q/R to turn. Space stops."
+    },
+    {
+      "t": 8.36,
+      "x": 3.9209653447396384,
+      "z": 1.5556093882709852,
+      "q": [
+        0.997097426332377,
+        -0.03501970158967907,
+        -0.008047068803867536,
+        -0.06712367380877518
+      ],
+      "c": 0.9931870102882385,
+      "meanGap": 0.05140596544519465,
+      "inference": 3.800000011920929,
+      "physics": 1.199999988079071,
+      "render": 0.5999999940395355,
+      "playing": true,
+      "status": "Select speed before Start, or tap W/S while walking: ±0.1 m/s. Hold A/D to move sideways, Q/R to turn. Space stops."
+    },
+    {
+      "t": 8.88,
+      "x": 4.1781477047848234,
+      "z": 1.6198882610153613,
+      "q": [
+        0.9984120271311531,
+        0.013895832516828657,
+        -0.02102956230166318,
+        -0.050379434573321856
+      ],
+      "c": 0.9957119822502136,
+      "meanGap": 0.032371243173107106,
+      "inference": 2.5,
+      "physics": 1.300000011920929,
+      "render": 0.9000000059604645,
+      "playing": true,
+      "status": "Select speed before Start, or tap W/S while walking: ±0.1 m/s. Hold A/D to move sideways, Q/R to turn. Space stops."
+    },
+    {
+      "t": 9.4,
+      "x": 4.443902563222941,
+      "z": 1.7447911988251745,
+      "q": [
+        0.9993756763304542,
+        0.01326028455368653,
+        -0.017634237249085957,
+        -0.027594493821177093
+      ],
+      "c": 0.9972447156906128,
+      "meanGap": 0.03825016522949392,
+      "inference": 4.0999999940395355,
+      "physics": 1.699999988079071,
+      "render": 0.5999999940395355,
+      "playing": true,
+      "status": "Select speed before Start, or tap W/S while walking: ±0.1 m/s. Hold A/D to move sideways, Q/R to turn. Space stops."
+    },
+    {
+      "t": 9.9,
+      "x": 4.694630561800836,
+      "z": 1.7845909326043201,
+      "q": [
+        0.9968307653092852,
+        -0.050489400469265956,
+        -0.012202909107447148,
+        -0.06025225956321485
+      ],
+      "c": 0.9981845021247864,
+      "meanGap": 0.040934550128926966,
+      "inference": 3.7000000178813934,
+      "physics": 1.600000023841858,
+      "render": 0.6000000238418579,
+      "playing": true,
+      "status": "Select speed before Start, or tap W/S while walking: ±0.1 m/s. Hold A/D to move sideways, Q/R to turn. Space stops."
+    },
+    {
+      "t": 10.42,
+      "x": 4.999793249887433,
+      "z": 1.8850164375739744,
+      "q": [
+        0.9992217488722372,
+        0.0336205298266785,
+        -0.014106705494557276,
+        -0.015051824307078892
+      ],
+      "c": 0.9988425970077515,
+      "meanGap": 0.03210294575375669,
+      "inference": 7.0999999940395355,
+      "physics": 1.199999988079071,
+      "render": 0.5999999940395355,
+      "playing": true,
+      "status": "Select speed before Start, or tap W/S while walking: ±0.1 m/s. Hold A/D to move sideways, Q/R to turn. Space stops."
+    },
+    {
+      "t": 10.94,
+      "x": 5.29097317685519,
+      "z": 2.0273471148427795,
+      "q": [
+        0.9999608687445056,
+        0.004587940495740079,
+        -0.0026521719871789706,
+        -0.007083626577678339
+      ],
+      "c": 0.9992424845695496,
+      "meanGap": 0.03636381185469143,
+      "inference": 5,
+      "physics": 1.199999988079071,
+      "render": 0.5999999940395355,
+      "playing": true,
+      "status": "Select speed before Start, or tap W/S while walking: ±0.1 m/s. Hold A/D to move sideways, Q/R to turn. Space stops."
+    },
+    {
+      "t": 11.46,
+      "x": 5.56957319858919,
+      "z": 2.0823888607774377,
+      "q": [
+        0.9978443782389292,
+        -0.03242992762986562,
+        -0.006949763138621573,
+        -0.05662682582665267
+      ],
+      "c": 0.9995239973068237,
+      "meanGap": 0.03076393441122802,
+      "inference": 2.600000023841858,
+      "physics": 1.0999999940395355,
+      "render": 0.699999988079071,
+      "playing": true,
+      "status": "Select speed before Start, or tap W/S while walking: ±0.1 m/s. Hold A/D to move sideways, Q/R to turn. Space stops."
+    },
+    {
+      "t": 12,
+      "x": 5.8889632601761255,
+      "z": 2.183738450471524,
+      "q": [
+        0.999777245499785,
+        0.02008916128199169,
+        -0.004087774973009582,
+        0.005017477017295407
+      ],
+      "c": 0.9997146129608154,
+      "meanGap": 0.02604873787193375,
+      "inference": 4.199999988079071,
+      "physics": 1.7000000178813934,
+      "render": 0.9000000059604645,
+      "playing": true,
+      "status": "Select speed before Start, or tap W/S while walking: ±0.1 m/s. Hold A/D to move sideways, Q/R to turn. Space stops."
+    },
+    {
+      "t": 12.5,
+      "x": 6.150022531417883,
+      "z": 2.2975386439810124,
+      "q": [
+        0.9997837496600059,
+        0.015877591319088814,
+        0.012155563640199372,
+        0.005709490544005858
+      ],
+      "c": 0.9998105764389038,
+      "meanGap": 0.031333860348571434,
+      "inference": 2.9000000059604645,
+      "physics": 1.7999999821186066,
+      "render": 0.7000000178813934,
+      "playing": true,
+      "status": "Select speed before Start, or tap W/S while walking: ±0.1 m/s. Hold A/D to move sideways, Q/R to turn. Space stops."
+    },
+    {
+      "t": 13.02,
+      "x": 6.403643061575615,
+      "z": 2.3596005462489487,
+      "q": [
+        0.9952723742655125,
+        -0.011229767002233323,
+        -0.016443583539863638,
+        -0.09505999114944183
+      ],
+      "c": 0.999882161617279,
+      "meanGap": 0.04083609210456756,
+      "inference": 3.199999988079071,
+      "physics": 1,
+      "render": 1,
+      "playing": true,
+      "status": "Select speed before Start, or tap W/S while walking: ±0.1 m/s. Hold A/D to move sideways, Q/R to turn. Space stops."
+    },
+    {
+      "t": 13.56,
+      "x": 6.7637787558330755,
+      "z": 2.387306577553379,
+      "q": [
+        0.998723629079736,
+        0.02676660026573794,
+        -0.0014687105046415337,
+        -0.04280776468667926
+      ],
+      "c": 0.9694359302520752,
+      "meanGap": 0.043378792663309025,
+      "inference": 4.200000017881393,
+      "physics": 1.9000000059604645,
+      "render": 0.6000000238418579,
+      "playing": true,
+      "status": "Select speed before Start, or tap W/S while walking: ±0.1 m/s. Hold A/D to move sideways, Q/R to turn. Space stops."
+    },
+    {
+      "t": 14.08,
+      "x": 7.048384398177623,
+      "z": 2.3801814127860736,
+      "q": [
+        0.9983594737818593,
+        0.017957659064265066,
+        0.011381902058055374,
+        -0.05316329463531897
+      ],
+      "c": 0.9803249835968018,
+      "meanGap": 0.015482928663651573,
+      "inference": 2.7000000178813934,
+      "physics": 1,
+      "render": 0.7000000178813934,
+      "playing": true,
+      "status": "Select speed before Start, or tap W/S while walking: ±0.1 m/s. Hold A/D to move sideways, Q/R to turn. Space stops."
+    },
+    {
+      "t": 14.6,
+      "x": 7.342923446041164,
+      "z": 2.383341206224292,
+      "q": [
+        0.9963661902795179,
+        -0.03107481287135973,
+        0.016386984167219,
+        -0.07759019024846572
+      ],
+      "c": 0.9888502955436707,
+      "meanGap": 0.011784116692721525,
+      "inference": 3.9000000059604645,
+      "physics": 1.5999999940395355,
+      "render": 0.29999998211860657,
+      "playing": true,
+      "status": "Select speed before Start, or tap W/S while walking: ±0.1 m/s. Hold A/D to move sideways, Q/R to turn. Space stops."
+    },
+    {
+      "t": 15.120000000000001,
+      "x": 7.634274450080035,
+      "z": 2.383412300061265,
+      "q": [
+        0.9991966139082709,
+        0.005728642976771936,
+        0.00583119052322169,
+        -0.039233998279206074
+      ],
+      "c": 0.9937410950660706,
+      "meanGap": 0.011262800923005783,
+      "inference": 4,
+      "physics": 2.199999988079071,
+      "render": 0.4000000059604645,
+      "playing": true,
+      "status": "Select speed before Start, or tap W/S while walking: ±0.1 m/s. Hold A/D to move sideways, Q/R to turn. Space stops."
+    }
+  ],
+  "stair_end": {
+    "t": 15.120000000000001,
+    "x": 7.634274450080035,
+    "z": 2.383412300061265,
+    "q": [
+      0.9991966139082709,
+      0.005728642976771936,
+      0.00583119052322169,
+      -0.039233998279206074
+    ],
+    "c": 0.9937410950660706,
+    "meanGap": 0.011262800923005783,
+    "inference": 4,
+    "physics": 2.199999988079071,
+    "render": 0.4000000059604645,
+    "playing": true,
+    "status": "Select speed before Start, or tap W/S while walking: ±0.1 m/s. Hold A/D to move sideways, Q/R to turn. Space stops."
+  },
+  "layout": {
+    "body": 390,
+    "viewport": 390,
+    "maps": [
+      {
+        "w": 73,
+        "h": 113
+      },
+      {
+        "w": 73,
+        "h": 113
+      }
+    ],
+    "summaryBlank": true
+  },
+  "errors": []
+}

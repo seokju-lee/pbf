@@ -1,0 +1,24 @@
+{
+  "summary": {
+    "src": "assets/videos/featured/summary.mp4",
+    "poster": "assets/videos/featured/summary.jpg",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "frames": 5303,
+    "duration": 176.76666666666668,
+    "panel_order": [],
+    "title": "Summary Video"
+  },
+  "intro": {
+    "src": "assets/videos/featured/intro-187cells.mp4",
+    "poster": "assets/videos/featured/intro-187cells.jpg",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "frames": 180,
+    "duration": 6.0,
+    "panel_order": [],
+    "title": "PBF on real stairs"
+  }
+}

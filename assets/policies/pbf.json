@@ -1,0 +1,22 @@
+{
+  "source_sha256": "78b70f75e3e078be33a7936887a47ab7576206c04165429855b1853cc4031f2e",
+  "onnx_sha256": "a9d4c9550335abce8b53ce807e8904884e02cb25fa0ea840937e6a712748e8ae",
+  "opset": 18,
+  "torch_version": "2.7.0+cu126",
+  "inputs": [
+    "obs",
+    "history",
+    "mean",
+    "variance",
+    "validity",
+    "confidence"
+  ],
+  "outputs": [
+    "actions",
+    "next_mean",
+    "next_variance",
+    "next_validity",
+    "next_confidence",
+    "actor_confidence"
+  ]
+}

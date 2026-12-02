@@ -1,0 +1,25 @@
+{
+  "course": {
+    "steps": 16,
+    "tread_depth_m": 0.2,
+    "first_tread_center_m": 1.8,
+    "half_width_m": 10,
+    "landing_length_m": 3,
+    "default_riser_m": 0.1,
+    "riser_m": 0.1
+  },
+  "command_mps": 0.6,
+  "time_s": 11.44,
+  "base": [
+    5.369122394328229,
+    0.009189160955178105,
+    2.383317929631247,
+    0.9968525112574451,
+    -0.02202778322016621,
+    0.043295111859924955,
+    -0.06265285991211156
+  ],
+  "reached_landing": true,
+  "fell": false,
+  "errors": []
+}

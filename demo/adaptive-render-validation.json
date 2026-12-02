@@ -1,0 +1,27 @@
+{
+  "condition": "Synthetic 65-ms main-thread work per animation callback, removed after automatic downscale; this is a functional test, not a device benchmark.",
+  "initial": {
+    "scale": 1,
+    "t": 0.54,
+    "wall": 2966.9000000059605
+  },
+  "under_load": {
+    "scale": 0.8,
+    "t": 3.2600000000000002,
+    "wall": 5625.9000000059605,
+    "width": 576,
+    "css": 720
+  },
+  "recovered": {
+    "scale": 0.85,
+    "t": 9.32,
+    "wall": 11579
+  },
+  "map_canvas_dimensions": [
+    220,
+    340
+  ],
+  "physics_real_time_factor_under_load": 1.0229409552463333,
+  "pause_stops_redraw": true,
+  "errors": []
+}

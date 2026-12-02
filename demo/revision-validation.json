@@ -1,0 +1,51 @@
+{
+  "control_increments": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6
+  ],
+  "persistent_release": true,
+  "auto_repeat_ignored": true,
+  "speed_bounds": [
+    -0.5,
+    0.9
+  ],
+  "touch": true,
+  "pause_stops_render": true,
+  "course": {
+    "steps": 16,
+    "tread_depth_m": 0.2,
+    "first_tread_center_m": 1.8,
+    "half_width_m": 10,
+    "landing_length_m": 3,
+    "default_riser_m": 0.1,
+    "riser_m": 0.1
+  },
+  "landing": {
+    "time": 13.6,
+    "base": [
+      5.456477800089276,
+      0.2366868778451884,
+      2.379631281222292,
+      0.9990591898495468,
+      0.01863206688101748,
+      0.026162524118832874,
+      -0.029139382159552266
+    ],
+    "confidence": 0.515629231929779
+  },
+  "inference_reference_errors": {
+    "actions": 5.960464477539062e-07,
+    "next_mean": 5.066394805908203e-07,
+    "next_variance": 9.313225746154785e-09,
+    "next_validity": 0,
+    "next_confidence": 1.7881393432617188e-07,
+    "actor_confidence": 1.4901161193847656e-07
+  },
+  "errors": [],
+  "summary_after_abstract": true,
+  "responsive": true
+}

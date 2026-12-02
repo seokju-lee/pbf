@@ -1,0 +1,18 @@
+{
+  "method": "Same 1400x1000 headless Chromium, flat course, 6 seconds after startup, same GPU/software rendering environment. Renderer cap is 30 Hz; presentation is 25 Hz. Device-dependent.",
+  "before": {
+    "render_fps": 4.680967830465628,
+    "rendered_triangles": 395516,
+    "wall_ms": 6195.299999982119,
+    "rendered_frames": 29,
+    "simulation_rate": 0.9945429300248868
+  },
+  "after": {
+    "render_fps": 22.409614554563145,
+    "rendered_triangles": 38532,
+    "wall_ms": 6024.200000017881,
+    "rendered_frames": 135,
+    "simulation_rate": 1.0113526003787408
+  },
+  "policy_sha256": "a9d4c9550335abce8b53ce807e8904884e02cb25fa0ea840937e6a712748e8ae"
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "depth_m": 0.26,
+    "steps": 16,
+    "height_m": 0.1,
+    "command_mps": 0.6,
+    "seed": 44,
+    "success": false,
+    "tilt_p95_deg": 32.821007876342996,
+    "tilt_max_deg": 54.85265879427709,
+    "mean_rmse_mm": 77.99529923985784,
+    "same_tread_bilateral_support_fraction": 0.03424657534246575,
+    "duration_s": 6.5,
+    "nonfoot_impulse_bw_s": 0.43123743158110245
+  },
+  {
+    "depth_m": 0.28,
+    "steps": 16,
+    "height_m": 0.1,
+    "command_mps": 0.6,
+    "seed": 44,
+    "success": true,
+    "tilt_p95_deg": 7.585379834266012,
+    "tilt_max_deg": 8.368739540561293,
+    "mean_rmse_mm": 48.7119372098437,
+    "same_tread_bilateral_support_fraction": 0.04112554112554113,
+    "duration_s": 14.02,
+    "nonfoot_impulse_bw_s": 0.29652197749054654
+  }
+]

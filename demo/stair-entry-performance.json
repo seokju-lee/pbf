@@ -1,0 +1,356 @@
+{
+  "date": "2026-11-03",
+  "scope": "Local browser rendering benchmark; not a locomotion benchmark or a guarantee of visitor-device performance.",
+  "protocol": {
+    "browser": "/usr/bin/google-chrome, headless, --no-sandbox --enable-unsafe-swiftshader",
+    "viewport_px": [
+      1400,
+      1000
+    ],
+    "course": {
+      "steps": 16,
+      "tread_depth_m": 0.2,
+      "first_tread_center_m": 1.8,
+      "half_width_m": 10,
+      "landing_length_m": 3,
+      "default_riser_m": 0.1
+    },
+    "command": "0.6 m/s forward requested at control count 40 (0.8 s); existing command ramp retained.",
+    "duration_simulation_s": 14,
+    "initialization": "Native browser reset, with no randomized initial perturbation; same policy, physics and geometry before/after.",
+    "stages_base_x_m": {
+      "approach": [
+        0.2,
+        1.3
+      ],
+      "entry": [
+        1.3,
+        2.3
+      ],
+      "stairs": [
+        2.3,
+        4.9
+      ],
+      "landing": [
+        4.9,
+        8
+      ]
+    },
+    "array_statistics": [
+      "median",
+      "p95",
+      "p99",
+      "maximum"
+    ],
+    "fps": "Render callbacks per elapsed wall second within each position interval.",
+    "message_delay_ms": "Worker postMessage to main-thread listener, using performance.timeOrigin + performance.now().",
+    "physics_ms": "Previous four-substep physics duration, as exposed by the worker frame telemetry.",
+    "instrumentation": "Same test-only deterministic command and pose/message/render timestamp collection in both versions.",
+    "runs_per_variant": 1
+  },
+  "source_sha256": {
+    "before": {
+      "live-demo.js": "df370fee025ad0b3feab695233b23f36c9eac7042b0184611f7daffb109f4942",
+      "sim-worker.js": "805636b530dd958b8a22178421a8a22b89ce7cf6a91544f9145621da1aefdba5"
+    },
+    "after": {
+      "live-demo.js": "b251c46b2a430288f747d7c987ed989e28fd808dda0e6dbd349b0bc5ae9a2931",
+      "sim-worker.js": "e76c2a5f84418140051cf05a3910cce99b69982108b138fc4fc913e62cebb82a"
+    },
+    "policy_onnx": "a9d4c9550335abce8b53ce807e8904884e02cb25fa0ea840937e6a712748e8ae"
+  },
+  "before": {
+    "variant": "before",
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "errors": [],
+    "stages": {
+      "approach": {
+        "inference_ms": [
+          1.1,
+          1.4,
+          1.6,
+          2.1
+        ],
+        "physics_ms": [
+          0.8,
+          1.06,
+          1.2,
+          1.2
+        ],
+        "contacts": [
+          2.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "message_delay_ms": [
+          8.4,
+          15.5,
+          16.876,
+          17.1
+        ],
+        "render_gap_ms": [
+          17.2,
+          18.795,
+          21.264,
+          22.0
+        ],
+        "fps": 57.7323490444294,
+        "real_time_factor": 1.021808032543597,
+        "draw_calls": 73
+      },
+      "entry": {
+        "inference_ms": [
+          0.9,
+          1.2,
+          1.3,
+          1.6
+        ],
+        "physics_ms": [
+          0.8,
+          1.03,
+          1.166,
+          1.2
+        ],
+        "contacts": [
+          2.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "message_delay_ms": [
+          13.2,
+          17.3,
+          18.332,
+          18.8
+        ],
+        "render_gap_ms": [
+          18.7,
+          20.7,
+          21.359,
+          22.1
+        ],
+        "fps": 53.42161694455378,
+        "real_time_factor": 1.0081631117699386,
+        "draw_calls": 73
+      },
+      "stairs": {
+        "inference_ms": [
+          1.0,
+          1.3,
+          1.5,
+          1.9
+        ],
+        "physics_ms": [
+          0.8,
+          1.17,
+          1.3,
+          1.5
+        ],
+        "contacts": [
+          2.0,
+          4.0,
+          5.54,
+          6.0
+        ],
+        "message_delay_ms": [
+          9.3,
+          19.08,
+          20.954,
+          28.1
+        ],
+        "render_gap_ms": [
+          19.4,
+          22.27,
+          24.541,
+          28.2
+        ],
+        "fps": 52.00758076610104,
+        "real_time_factor": 1.0169890071121537,
+        "draw_calls": 73
+      },
+      "landing": {
+        "inference_ms": [
+          0.8,
+          1.1,
+          1.174,
+          1.2
+        ],
+        "physics_ms": [
+          0.7,
+          0.9,
+          0.974,
+          1.0
+        ],
+        "contacts": [
+          1.0,
+          3.7,
+          4.0,
+          4.0
+        ],
+        "message_delay_ms": [
+          5.8,
+          13.98,
+          14.692,
+          14.9
+        ],
+        "render_gap_ms": [
+          16.6,
+          17.4,
+          17.71,
+          17.8
+        ],
+        "fps": 59.996129283366,
+        "real_time_factor": 1.0089251067015637,
+        "draw_calls": 73
+      }
+    }
+  },
+  "after": {
+    "variant": "after",
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "errors": [],
+    "stages": {
+      "approach": {
+        "inference_ms": [
+          1.0,
+          1.4,
+          1.5,
+          1.5
+        ],
+        "physics_ms": [
+          0.8,
+          1.1,
+          1.2,
+          1.3
+        ],
+        "contacts": [
+          2.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "message_delay_ms": [
+          6.2,
+          13.7,
+          14.268,
+          14.7
+        ],
+        "render_gap_ms": [
+          16.6,
+          17.2,
+          17.374,
+          17.4
+        ],
+        "fps": 60.00472478147886,
+        "real_time_factor": 1.0207939508506616,
+        "draw_calls": 6
+      },
+      "entry": {
+        "inference_ms": [
+          1.0,
+          1.33,
+          1.566,
+          1.7
+        ],
+        "physics_ms": [
+          0.9,
+          1.2,
+          1.266,
+          1.4
+        ],
+        "contacts": [
+          2.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "message_delay_ms": [
+          7.5,
+          14.66,
+          16.262,
+          17.8
+        ],
+        "render_gap_ms": [
+          16.7,
+          17.3,
+          17.842,
+          18.1
+        ],
+        "fps": 60.015853244658274,
+        "real_time_factor": 1.0176184690180992,
+        "draw_calls": 6
+      },
+      "stairs": {
+        "inference_ms": [
+          0.8,
+          1.2,
+          1.454,
+          1.7
+        ],
+        "physics_ms": [
+          0.8,
+          1.0,
+          1.1,
+          1.3
+        ],
+        "contacts": [
+          2.0,
+          4.0,
+          5.54,
+          6.0
+        ],
+        "message_delay_ms": [
+          7.2,
+          14.6,
+          15.454,
+          16.8
+        ],
+        "render_gap_ms": [
+          16.7,
+          17.4,
+          17.993,
+          19.2
+        ],
+        "fps": 60.00617710662465,
+        "real_time_factor": 1.0181561368928684,
+        "draw_calls": 6
+      },
+      "landing": {
+        "inference_ms": [
+          0.8,
+          1.07,
+          1.174,
+          1.2
+        ],
+        "physics_ms": [
+          0.6,
+          0.8,
+          0.874,
+          0.9
+        ],
+        "contacts": [
+          1.0,
+          3.7,
+          4.0,
+          4.0
+        ],
+        "message_delay_ms": [
+          4.7,
+          12.75,
+          13.048,
+          13.1
+        ],
+        "render_gap_ms": [
+          16.65,
+          17.155,
+          17.271,
+          17.3
+        ],
+        "fps": 59.98800239666022,
+        "real_time_factor": 1.0383386581840384,
+        "draw_calls": 6
+      }
+    }
+  }
+}

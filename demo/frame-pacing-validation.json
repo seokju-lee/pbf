@@ -1,0 +1,74 @@
+{
+  "method": "Sequential 7-second browser samples at 1400x1000, same 16-step 20-cm tread course, 0.6 m/s command; headless Chromium with identical launch flags. Rendering includes camera redraws; fresh policy poses arrive at 50 Hz. Device-dependent.",
+  "before": {
+    "variant": "baseline",
+    "fps": 22.061230589656628,
+    "frames": 155,
+    "frame_gap_ms": [
+      49.70000001788139,
+      50.534999997913836,
+      50.80000001192093
+    ],
+    "over_80ms": 0,
+    "real_time_factor": 1.0199524598429734,
+    "inference_ms": [
+      0.9500000029802322,
+      1.300000011920929
+    ],
+    "physics_ms": [
+      0.7999999821186066,
+      1.0999999940395355
+    ],
+    "render": {
+      "frame": 175,
+      "calls": 73,
+      "triangles": 38736,
+      "points": 0,
+      "lines": 366,
+      "pixelRatio": 1
+    },
+    "errors": []
+  },
+  "after": {
+    "variant": "final",
+    "fps": 52.68553853177395,
+    "frames": 370,
+    "frame_gap_ms": [
+      19.0,
+      21.559999996423716,
+      22.69599998831749
+    ],
+    "over_80ms": 0,
+    "real_time_factor": 1.019912578922675,
+    "inference_ms": [
+      1.0,
+      1.5
+    ],
+    "physics_ms": [
+      0.800000011920929,
+      1.199999988079071
+    ],
+    "render": {
+      "frame": 414,
+      "calls": 73,
+      "triangles": 38736,
+      "points": 0,
+      "lines": 366,
+      "pixelRatio": 1
+    },
+    "errors": []
+  },
+  "course": {
+    "steps": 16,
+    "tread_depth_m": 0.2,
+    "first_tread_center_m": 1.8,
+    "half_width_m": 10,
+    "landing_length_m": 3,
+    "default_riser_m": 0.1
+  },
+  "source_sha256": {
+    "live-demo.js": "df370fee025ad0b3feab695233b23f36c9eac7042b0184611f7daffb109f4942",
+    "sim-worker.js": "805636b530dd958b8a22178421a8a22b89ce7cf6a91544f9145621da1aefdba5"
+  },
+  "policy_sha256": "a9d4c9550335abce8b53ce807e8904884e02cb25fa0ea840937e6a712748e8ae"
+}

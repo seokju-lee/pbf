@@ -1,0 +1,216 @@
+{
+  "checkpoint": "TienKung-Lab/logs/g1_pbf49_finetune/20261112_temporal_confidence/candidate.pt",
+  "checkpoint_sha256": "c8d8a28f29401278c4932eed2e96f862887fb3911e8efcc68a2bc90d51547812",
+  "onnx_sha256": "7c4e9fe29a27e68dc0f0ecbf44d21b1555bc59e84ac99298f5348c6675fc9558",
+  "changes": [
+    "Re-exported the complete latest G1 checkpoint; checkpoint weights unchanged.",
+    "Verified ONNX, controller JSON and robot XML hashes before initialization.",
+    "Transmit selected speed before first policy step.",
+    "Preserve selected speed through Pause/Resume and Reset; full recurrent state still resets.",
+    "Initial command starts at the selected speed; subsequent interactive changes retain 1 m/s^2 ramp."
+  ],
+  "ui_checks": {
+    "preselected_start_speed": true,
+    "pause_resume_preserves_speed": true,
+    "reset_preserves_speed": true,
+    "space_stop": true,
+    "layout": {
+      "body": 390,
+      "viewport": 390,
+      "maps": [
+        {
+          "w": 73,
+          "h": 113
+        },
+        {
+          "w": 73,
+          "h": 113
+        }
+      ],
+      "summaryBlank": true
+    },
+    "errors": []
+  },
+  "bundle_guard": {
+    "mismatched_control_rejected": true,
+    "status": "Simulation error: Policy bundle mismatch: demo/control.json. Reload the page."
+  },
+  "browser": [
+    {
+      "height": 0.15,
+      "speed": 0.6,
+      "wait": 0,
+      "depth": 0.3,
+      "record": false,
+      "reached_landing_upright": true,
+      "fell": false,
+      "t": 16.64,
+      "base": [
+        7.670130348267535,
+        -2.2219270832110736,
+        3.1838031509483984,
+        0.9990770726960388,
+        0.013602739401327477,
+        0.00840659719444371,
+        -0.039865993246167575
+      ],
+      "mean_tilt_deg": 4.595978555875662,
+      "max_tilt_deg": 9.175755275845498,
+      "goal": 7.4
+    },
+    {
+      "height": 0.15,
+      "speed": 0.9,
+      "wait": 0,
+      "depth": 0.3,
+      "record": false,
+      "reached_landing_upright": true,
+      "fell": false,
+      "t": 10.16,
+      "base": [
+        7.7899210035913145,
+        -1.0289490192965318,
+        3.1766306286346357,
+        0.9997842594616562,
+        0.014399442564555909,
+        0.011642962787277096,
+        -0.009409144704541598
+      ],
+      "mean_tilt_deg": 4.346196398659815,
+      "max_tilt_deg": 8.930515873739832,
+      "goal": 7.4
+    },
+    {
+      "height": 0.175,
+      "speed": 0.6,
+      "wait": 0,
+      "depth": 0.3,
+      "record": false,
+      "reached_landing_upright": true,
+      "fell": false,
+      "t": 18.04,
+      "base": [
+        7.677174048578102,
+        -2.6818980645435873,
+        3.5778557707244536,
+        0.9982259509301162,
+        -0.01411303527380901,
+        0.021702452132298183,
+        -0.05361694411724527
+      ],
+      "mean_tilt_deg": 4.439384185209912,
+      "max_tilt_deg": 9.35685917327007,
+      "goal": 7.4
+    },
+    {
+      "height": 0.175,
+      "speed": 0.9,
+      "wait": 0,
+      "depth": 0.3,
+      "record": false,
+      "reached_landing_upright": true,
+      "fell": false,
+      "t": 12.44,
+      "base": [
+        7.806323051286941,
+        -2.2557394326382445,
+        3.5721149522842746,
+        0.9950041330645013,
+        -0.01570196262384557,
+        0.02367385136375092,
+        -0.09570669943073824
+      ],
+      "mean_tilt_deg": 5.659236015447003,
+      "max_tilt_deg": 13.87406478824788,
+      "goal": 7.4
+    }
+  ],
+  "native": [
+    {
+      "height": 0.15,
+      "speed": 0.6,
+      "wait": 0,
+      "depth": 0.3,
+      "reached_landing_upright": true,
+      "fell": false,
+      "t": 17.1,
+      "base": [
+        7.663843917620347,
+        -2.628946857326095,
+        3.185374459913628,
+        0.9921715991478396,
+        -0.010760238175630325,
+        0.011568774099078765,
+        -0.12387856386262436
+      ],
+      "mean_tilt_deg": 4.679566546520652,
+      "max_tilt_deg": 8.619422000514675,
+      "goal": 7.4
+    },
+    {
+      "height": 0.15,
+      "speed": 0.9,
+      "wait": 0,
+      "depth": 0.3,
+      "reached_landing_upright": true,
+      "fell": false,
+      "t": 10.16,
+      "base": [
+        7.789919802345544,
+        -1.0289647246735383,
+        3.1766307261468696,
+        0.9997842500876598,
+        0.014399569595382133,
+        0.011642505436899963,
+        -0.009410512168584366
+      ],
+      "mean_tilt_deg": 4.3461913990606735,
+      "max_tilt_deg": 8.930522219044708,
+      "goal": 7.4
+    },
+    {
+      "height": 0.175,
+      "speed": 0.6,
+      "wait": 0,
+      "depth": 0.3,
+      "reached_landing_upright": true,
+      "fell": false,
+      "t": 17.64,
+      "base": [
+        7.678426333828762,
+        -2.3329900244398543,
+        3.5750687154727294,
+        0.9986485305570353,
+        0.0019896064309051823,
+        0.018578245311075672,
+        -0.04849745028025655
+      ],
+      "mean_tilt_deg": 4.94235881764278,
+      "max_tilt_deg": 10.63198963987333,
+      "goal": 7.4
+    },
+    {
+      "height": 0.175,
+      "speed": 0.9,
+      "wait": 0,
+      "depth": 0.3,
+      "reached_landing_upright": true,
+      "fell": false,
+      "t": 12.4,
+      "base": [
+        7.799464940502384,
+        -2.061386881768124,
+        3.575569421845606,
+        0.9956828320629593,
+        -0.03383201508987081,
+        0.020791830540773527,
+        -0.08389751172000015
+      ],
+      "mean_tilt_deg": 5.684354358060459,
+      "max_tilt_deg": 13.873691335497153,
+      "goal": 7.4
+    }
+  ],
+  "criterion": "Diagnostic: pelvis beyond landing +0.9 m, upright cosine >=0.8 and pelvis >=0.55 m above landing for 0.5 s; not the paper contact-based completion metric.",
+  "scope": "One nominal reset per height/speed; 16 steps, tread depth 0.30 m, 15/17.5 cm, 0.6/0.9 m/s. No claim of robustness to all start phases, low speeds, lateral drift, or hardware transfer."
+}
